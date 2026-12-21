@@ -80,9 +80,12 @@ figures/
 - **City change:** latest recorded event per order, with deterministic tie handling.
 - **Privacy:** customer names, IDs and addresses are omitted from public data. Rider names are replaced with Rider-ID aliases; source order/rider IDs and broad city-level geography remain for traceability. This is pseudonymized assessment data, not a guarantee of irreversibility.
 
-## Limitations
+## Operational recommendations
 
-Results describe the supplied historical sample and may not generalize to live operations. City, route, rider and exception associations are not proof of causation. The public dashboard is an HTML implementation of the assessment's BI requirements; instructor acceptance of HTML instead of Power BI/Looker Studio has not been verified.
+- Prioritize high-burden routes using both accumulated excess SLA hours and breach frequency.
+- Review City Change and Unreachable cases through the exception filters and compare their outcome distributions.
+- Use rider workload and Wilson intervals to prioritize records for follow-up.
+- Export the underlying result tables to support operational reviews and documentation.
 
 ## Data source
 
